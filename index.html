@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TNPSC Group 4 Marks Calculator (Unofficial)</title>
+    <meta
+      name="description"
+      content="Free, fast, unofficial TNPSC Group 4 marks calculator in English and Tamil. Check Part A Tamil eligibility (60/150), section marks, and total out of 300."
+    />
+    <meta name="theme-color" content="#1F1F1F" />
+    <script>
+      try {
+        if (localStorage.getItem('tnpsc_g4_theme') === 'light') {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    </script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main" data-i18n="skip.main">Skip to main content</a>
+
+    <div class="unofficial-bar" role="note">
+      <div class="container unofficial-bar__inner">
+        <svg
+          class="unofficial-bar__icon"
+          width="16"
+          height="16"
+          viewBox="0 0 16 16"
+          fill="none"
+          aria-hidden="true"
+        >
+          <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5" />
+          <path d="M8 7.2V11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <circle cx="8" cy="4.7" r="0.9" fill="currentColor" />
+        </svg>
+        <p style="margin: 0">
+          <strong data-i18n="notice.unofficial.strong">Unofficial site:</strong>
+          <span data-i18n="notice.unofficial.text"
+            >Not connected with, endorsed by, or affiliated with TNPSC.</span
+          >
+        </p>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="header-top">
+          <a class="brand" href="index.html">
+            <img
+              class="brand__mark"
+              src="favicon.svg"
+              alt=""
+              width="34"
+              height="34"
+            />
+            <span class="brand__text">
+              <span class="brand__name" data-i18n="brand.name">TNPSC Group 4</span>
+              <span class="brand__sub" data-i18n="brand.sub">Marks Calculator</span>
+            </span>
+          </a>
+
+          <div class="controls-group controls-group--mobile">
+            <button
+              type="button"
+              class="theme-toggle"
+              data-theme-toggle
+              aria-label="Switch to light theme"
+              title="Switch to light theme"
+              aria-pressed="false"
+            >
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            </button>
+
+            <div
+              class="lang-toggle"
+              role="group"
+              data-i18n-aria="lang.aria"
+              aria-label="Select language"
+            >
+              <button
+                type="button"
+                class="lang-toggle__btn"
+                data-lang-btn="en"
+                aria-pressed="true"
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                class="lang-toggle__btn"
+                data-lang-btn="ta"
+                aria-pressed="false"
+              >
+                தமிழ்
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <nav class="site-nav" data-i18n-aria="nav.aria" aria-label="Main navigation">
+          <ul class="site-nav__list">
+            <li>
+              <a
+                class="site-nav__link"
+                href="index.html"
+                aria-current="page"
+                data-i18n="nav.home"
+                >Calculator</a
+              >
+            </li>
+            <li>
+              <a class="site-nav__link" href="about.html" data-i18n="nav.about">About</a>
+            </li>
+            <li>
+              <a class="site-nav__link" href="contact.html" data-i18n="nav.contact"
+                >Contact</a
+              >
+            </li>
+            <li>
+              <a class="site-nav__link" href="privacy.html" data-i18n="nav.privacy"
+                >Privacy Policy</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-controls">
+          <div class="controls-group">
+            <button
+              type="button"
+              class="theme-toggle"
+              data-theme-toggle
+              aria-label="Switch to light theme"
+              title="Switch to light theme"
+              aria-pressed="false"
+            >
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            </button>
+
+            <div
+              class="lang-toggle"
+              role="group"
+              data-i18n-aria="lang.aria"
+              aria-label="Select language"
+            >
+              <button
+                type="button"
+                class="lang-toggle__btn"
+                data-lang-btn="en"
+                aria-pressed="true"
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                class="lang-toggle__btn"
+                data-lang-btn="ta"
+                aria-pressed="false"
+              >
+                தமிழ்
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      <div class="page-header">
+        <h1 class="page-header__title" data-i18n="home.title">
+          TNPSC Group 4 Marks Calculator
+        </h1>
+        <p class="page-header__lead" data-i18n="home.lead">
+          Enter the number of correct answers in each section to calculate your estimated
+          marks out of 300.
+        </p>
+
+        <div class="fact-strip">
+          <div class="fact-item">
+            <span class="fact-item__label" data-i18n="fact.perQ.label"
+              >Per correct answer</span
+            >
+            <span class="fact-item__value tabular" data-i18n="fact.perQ.value"
+              >1.5 marks</span
+            >
+          </div>
+          <div class="fact-item">
+            <span class="fact-item__label" data-i18n="fact.neg.label"
+              >Negative marking</span
+            >
+            <span class="fact-item__value" data-i18n="fact.neg.value">None</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-item__label" data-i18n="fact.tamilMin.label"
+              >Tamil minimum</span
+            >
+            <span class="fact-item__value tabular" data-i18n="fact.tamilMin.value"
+              >60 / 150</span
+            >
+          </div>
+          <div class="fact-item">
+            <span class="fact-item__label" data-i18n="fact.totalMin.label"
+              >Total minimum</span
+            >
+            <span class="fact-item__value tabular" data-i18n="fact.totalMin.value"
+              >90 / 300</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <section class="calc-workspace" aria-label="Marks calculator">
+        <!-- Input Panel -->
+        <div class="panel">
+          <h2 class="panel__title" data-i18n="form.title">Enter Correct Answers</h2>
+          <p class="panel__subtitle" data-i18n="form.subtitle">
+            Whole numbers only. Blank or decimal values are not accepted.
+          </p>
+
+          <form id="calc-form" novalidate>
+            <div class="field">
+              <div class="field__header">
+                <label class="field__label" for="input-tamil" data-i18n="field.tamil.label"
+                  >Part A — Tamil Eligibility &amp; Scoring</label
+                >
+                <span class="field__range tabular" data-i18n="field.tamil.range"
+                  >0 to 100</span
+                >
+              </div>
+              <p class="field__hint" id="hint-tamil" data-i18n="field.tamil.hint">
+                100 questions · Maximum 150 marks · Minimum 60 marks (40 correct)
+              </p>
+              <div class="field__input-wrap">
+                <input
+                  class="field__input"
+                  id="input-tamil"
+                  name="tamil"
+                  type="text"
+                  inputmode="numeric"
+                  autocomplete="off"
+                  spellcheck="false"
+                  aria-describedby="hint-tamil error-tamil"
+                  aria-invalid="false"
+                  placeholder="0 – 100"
+                />
+                <span class="field__suffix" data-i18n="field.suffix.correct"
+                  >correct</span
+                >
+              </div>
+              <p class="field__error" id="error-tamil" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <div class="field__header">
+                <label class="field__label" for="input-gs" data-i18n="field.gs.label"
+                  >General Studies</label
+                >
+                <span class="field__range tabular" data-i18n="field.gs.range"
+                  >0 to 75</span
+                >
+              </div>
+              <p class="field__hint" id="hint-gs" data-i18n="field.gs.hint">
+                75 questions · Maximum 112.5 marks
+              </p>
+              <div class="field__input-wrap">
+                <input
+                  class="field__input"
+                  id="input-gs"
+                  name="gs"
+                  type="text"
+                  inputmode="numeric"
+                  autocomplete="off"
+                  spellcheck="false"
+                  aria-describedby="hint-gs error-gs"
+                  aria-invalid="false"
+                  placeholder="0 – 75"
+                />
+                <span class="field__suffix" data-i18n="field.suffix.correct"
+                  >correct</span
+                >
+              </div>
+              <p class="field__error" id="error-gs" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <div class="field__header">
+                <label
+                  class="field__label"
+                  for="input-aptitude"
+                  data-i18n="field.aptitude.label"
+                  >Aptitude &amp; Mental Ability</label
+                >
+                <span class="field__range tabular" data-i18n="field.aptitude.range"
+                  >0 to 25</span
+                >
+              </div>
+              <p class="field__hint" id="hint-aptitude" data-i18n="field.aptitude.hint">
+                25 questions · Maximum 37.5 marks
+              </p>
+              <div class="field__input-wrap">
+                <input
+                  class="field__input"
+                  id="input-aptitude"
+                  name="aptitude"
+                  type="text"
+                  inputmode="numeric"
+                  autocomplete="off"
+                  spellcheck="false"
+                  aria-describedby="hint-aptitude error-aptitude"
+                  aria-invalid="false"
+                  placeholder="0 – 25"
+                />
+                <span class="field__suffix" data-i18n="field.suffix.correct"
+                  >correct</span
+                >
+              </div>
+              <p class="field__error" id="error-aptitude" role="alert"></p>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary" data-i18n="btn.calculate">
+                Calculate Marks
+              </button>
+              <button
+                type="button"
+                id="btn-reset"
+                class="btn btn--secondary"
+                data-i18n="btn.reset"
+              >
+                Reset
+              </button>
+            </div>
+
+            <p class="form-footnote" data-i18n="form.footnote">
+              Your numbers stay on this device. Nothing is sent to any server.
+            </p>
+          </form>
+        </div>
+
+        <!-- Result Panel -->
+        <div class="panel" id="result-panel" aria-live="polite">
+          <h2 class="panel__title" data-i18n="result.title">Calculated Result</h2>
+          <p class="panel__subtitle" data-i18n="result.subtitle">
+            Based on 1.5 marks per correct answer with no negative marking.
+          </p>
+          <div id="result-content"></div>
+        </div>
+      </section>
+
+      <!-- AD SPACE 1: Below result, separated from all buttons and inputs. No ad code yet. -->
+      <aside
+        class="ad-slot ad-slot--after-result"
+        data-ad-slot="after-result"
+        aria-label="Advertisement"
+      >
+        <span class="ad-slot__label" data-i18n="ad.label">Advertisement</span>
+        <span class="ad-slot__placeholder" data-i18n="ad.slot1.desc"
+          >Reserved space — no ad code loaded</span
+        >
+      </aside>
+
+      <!-- Marking Scheme & Rules -->
+      <section class="info-section" aria-labelledby="ref-heading">
+        <h2 id="ref-heading" class="info-section__title" data-i18n="ref.title">
+          Marking Scheme &amp; Evaluation Rules
+        </h2>
+
+        <div class="info-grid">
+          <div class="panel">
+            <div class="score-table-wrap">
+              <table class="ref-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="ref.col.part">Paper Section</th>
+                    <th class="col-num" data-i18n="ref.col.q">Questions</th>
+                    <th class="col-num" data-i18n="ref.col.max">Max Marks</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-i18n="ref.row.tamil">
+                      Part A — Tamil Eligibility &amp; Scoring
+                    </td>
+                    <td class="col-num tabular">100</td>
+                    <td class="col-num tabular">150</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="ref.row.gs">Part B — General Studies</td>
+                    <td class="col-num tabular">75</td>
+                    <td class="col-num tabular">112.5</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="ref.row.apt">
+                      Part B — Aptitude &amp; Mental Ability
+                    </td>
+                    <td class="col-num tabular">25</td>
+                    <td class="col-num tabular">37.5</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td data-i18n="ref.row.total">Total</td>
+                    <td class="col-num tabular">200</td>
+                    <td class="col-num tabular">300</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 class="panel__title" data-i18n="rules.title">How Evaluation Works</h3>
+            <ul class="rules-list" style="margin-top: 0.75rem">
+              <li data-i18n="rules.li1">
+                Each correct answer awards 1.5 marks. There is no negative marking for
+                wrong or unanswered questions.
+              </li>
+              <li data-i18n="rules.li2">
+                Candidates must score at least 60 marks (40 correct answers) out of 150 in
+                Part A Tamil.
+              </li>
+              <li data-i18n="rules.li3">
+                If Part A Tamil marks are below 60, the remaining sections (General Studies
+                and Aptitude) are not evaluated.
+              </li>
+              <li data-i18n="rules.li4">
+                Always verify final scores and rules against the official TNPSC Group 4
+                notification and answer key.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- AD SPACE 2: Further down the page, separated from all interactive elements. No ad code yet. -->
+      <aside
+        class="ad-slot ad-slot--lower"
+        data-ad-slot="lower-page"
+        aria-label="Advertisement"
+      >
+        <span class="ad-slot__label" data-i18n="ad.label">Advertisement</span>
+        <span class="ad-slot__placeholder" data-i18n="ad.slot2.desc"
+          >Reserved space — no ad code loaded</span
+        >
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-note" data-i18n="footer.unofficial">
+            This is an independent, unofficial tool built for candidates to estimate their
+            TNPSC Group 4 marks. It is not connected with the Tamil Nadu Public Service
+            Commission (TNPSC).
+          </p>
+          <p class="footer-meta">
+            © <span id="current-year">2026</span> ·
+            <span data-i18n="footer.rights"
+              >All calculations run in your browser.</span
+            >
+          </p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="nav.home">Calculator</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="js/scoring.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

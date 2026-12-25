@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — TNPSC Group 4 Marks Calculator (Unofficial)</title>
+    <meta
+      name="description"
+      content="Privacy policy for the unofficial TNPSC Group 4 marks calculator. All calculations run locally in your browser with no login or database."
+    />
+    <meta name="theme-color" content="#1F1F1F" />
+    <script>
+      try {
+        if (localStorage.getItem('tnpsc_g4_theme') === 'light') {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    </script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="privacy">
+    <a class="skip-link" href="#main" data-i18n="skip.main">Skip to main content</a>
+
+    <div class="unofficial-bar" role="note">
+      <div class="container unofficial-bar__inner">
+        <svg
+          class="unofficial-bar__icon"
+          width="16"
+          height="16"
+          viewBox="0 0 16 16"
+          fill="none"
+          aria-hidden="true"
+        >
+          <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5" />
+          <path d="M8 7.2V11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <circle cx="8" cy="4.7" r="0.9" fill="currentColor" />
+        </svg>
+        <p style="margin: 0">
+          <strong data-i18n="notice.unofficial.strong">Unofficial site:</strong>
+          <span data-i18n="notice.unofficial.text"
+            >Not connected with, endorsed by, or affiliated with TNPSC.</span
+          >
+        </p>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="header-top">
+          <a class="brand" href="index.html">
+            <img
+              class="brand__mark"
+              src="favicon.svg"
+              alt=""
+              width="34"
+              height="34"
+            />
+            <span class="brand__text">
+              <span class="brand__name" data-i18n="brand.name">TNPSC Group 4</span>
+              <span class="brand__sub" data-i18n="brand.sub">Marks Calculator</span>
+            </span>
+          </a>
+
+          <div class="controls-group controls-group--mobile">
+            <button
+              type="button"
+              class="theme-toggle"
+              data-theme-toggle
+              aria-label="Switch to light theme"
+              title="Switch to light theme"
+              aria-pressed="false"
+            >
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            </button>
+
+            <div
+              class="lang-toggle"
+              role="group"
+              data-i18n-aria="lang.aria"
+              aria-label="Select language"
+            >
+              <button
+                type="button"
+                class="lang-toggle__btn"
+                data-lang-btn="en"
+                aria-pressed="true"
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                class="lang-toggle__btn"
+                data-lang-btn="ta"
+                aria-pressed="false"
+              >
+                தமிழ்
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <nav class="site-nav" data-i18n-aria="nav.aria" aria-label="Main navigation">
+          <ul class="site-nav__list">
+            <li>
+              <a class="site-nav__link" href="index.html" data-i18n="nav.home"
+                >Calculator</a
+              >
+            </li>
+            <li>
+              <a class="site-nav__link" href="about.html" data-i18n="nav.about">About</a>
+            </li>
+            <li>
+              <a class="site-nav__link" href="contact.html" data-i18n="nav.contact"
+                >Contact</a
+              >
+            </li>
+            <li>
+              <a
+                class="site-nav__link"
+                href="privacy.html"
+                aria-current="page"
+                data-i18n="nav.privacy"
+                >Privacy Policy</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-controls">
+          <div class="controls-group">
+            <button
+              type="button"
+              class="theme-toggle"
+              data-theme-toggle
+              aria-label="Switch to light theme"
+              title="Switch to light theme"
+              aria-pressed="false"
+            >
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            </button>
+
+            <div
+              class="lang-toggle"
+              role="group"
+              data-i18n-aria="lang.aria"
+              aria-label="Select language"
+            >
+              <button
+                type="button"
+                class="lang-toggle__btn"
+                data-lang-btn="en"
+                aria-pressed="true"
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                class="lang-toggle__btn"
+                data-lang-btn="ta"
+                aria-pressed="false"
+              >
+                தமிழ்
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      <div class="page-header">
+        <h1 class="page-header__title" data-i18n="privacy.title">Privacy Policy</h1>
+        <p class="page-header__lead" data-i18n="privacy.lead">
+          Plain-language summary of how this website handles your data.
+        </p>
+      </div>
+
+      <article class="prose-card">
+        <p
+          style="font-size: 0.84375rem; color: var(--ink-muted)"
+          data-i18n="privacy.updated"
+        >
+          Last updated: December 2026
+        </p>
+
+        <h2 data-i18n="privacy.h1">No Personal Data Collection</h2>
+        <p data-i18n="privacy.p1">
+          This calculator does not require registration, login, phone number, or email. The
+          answer counts you type into the calculator are processed entirely inside your web
+          browser using JavaScript and are never sent to any server or stored in a
+          database.
+        </p>
+
+        <h2 data-i18n="privacy.h2">Local Browser Storage</h2>
+        <p data-i18n="privacy.p2">
+          When you switch between English and Tamil or between dark and light themes, your
+          browser stores those preferences locally using localStorage (keys: tnpsc_g4_lang
+          and tnpsc_g4_theme) so the same settings load next time. You can clear them
+          anytime through your browser settings.
+        </p>
+
+        <h2 data-i18n="privacy.h3">Advertising &amp; Future Third-Party Cookies</h2>
+        <p data-i18n="privacy.p3">
+          Currently, this site contains empty reserved spaces for future advertisements and
+          does not load any advertising scripts or tracking cookies. If advertising (such
+          as Google AdSense) is enabled in the future, this policy will be updated to
+          explain how ad providers use cookies or device identifiers and how you can manage
+          your choices.
+        </p>
+
+        <h2 data-i18n="privacy.h4">Hosting &amp; Server Logs</h2>
+        <p data-i18n="privacy.p4">
+          This static website is designed to be hosted on Cloudflare Pages. Standard
+          technical request logs (such as IP address, browser type, and requested page) may
+          be processed by the hosting provider for security and reliability.
+        </p>
+
+        <h2 data-i18n="privacy.h5">Questions</h2>
+        <p data-i18n="privacy.p5">
+          If you have questions about this privacy policy, please visit the Contact page.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-note" data-i18n="footer.unofficial">
+            This is an independent, unofficial tool built for candidates to estimate their
+            TNPSC Group 4 marks. It is not connected with the Tamil Nadu Public Service
+            Commission (TNPSC).
+          </p>
+          <p class="footer-meta">
+            © <span id="current-year">2026</span> ·
+            <span data-i18n="footer.rights"
+              >All calculations run in your browser.</span
+            >
+          </p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="nav.home">Calculator</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="js/scoring.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

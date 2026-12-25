@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — TNPSC Group 4 Marks Calculator (Unofficial)</title>
+    <meta
+      name="description"
+      content="Learn how this unofficial TNPSC Group 4 marks calculator works, the marking scheme used, and important disclaimers."
+    />
+    <meta name="theme-color" content="#1F1F1F" />
+    <script>
+      try {
+        if (localStorage.getItem('tnpsc_g4_theme') === 'light') {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    </script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="about">
+    <a class="skip-link" href="#main" data-i18n="skip.main">Skip to main content</a>
+
+    <div class="unofficial-bar" role="note">
+      <div class="container unofficial-bar__inner">
+        <svg
+          class="unofficial-bar__icon"
+          width="16"
+          height="16"
+          viewBox="0 0 16 16"
+          fill="none"
+          aria-hidden="true"
+        >
+          <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5" />
+          <path d="M8 7.2V11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <circle cx="8" cy="4.7" r="0.9" fill="currentColor" />
+        </svg>
+        <p style="margin: 0">
+          <strong data-i18n="notice.unofficial.strong">Unofficial site:</strong>
+          <span data-i18n="notice.unofficial.text"
+            >Not connected with, endorsed by, or affiliated with TNPSC.</span
+          >
+        </p>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="header-top">
+          <a class="brand" href="index.html">
+            <img
+              class="brand__mark"
+              src="favicon.svg"
+              alt=""
+              width="34"
+              height="34"
+            />
+            <span class="brand__text">
+              <span class="brand__name" data-i18n="brand.name">TNPSC Group 4</span>
+              <span class="brand__sub" data-i18n="brand.sub">Marks Calculator</span>
+            </span>
+          </a>
+
+          <div class="controls-group controls-group--mobile">
+            <button
+              type="button"
+              class="theme-toggle"
+              data-theme-toggle
+              aria-label="Switch to light theme"
+              title="Switch to light theme"
+              aria-pressed="false"
+            >
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            </button>
+
+            <div
+              class="lang-toggle"
+              role="group"
+              data-i18n-aria="lang.aria"
+              aria-label="Select language"
+            >
+              <button
+                type="button"
+                class="lang-toggle__btn"
+                data-lang-btn="en"
+                aria-pressed="true"
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                class="lang-toggle__btn"
+                data-lang-btn="ta"
+                aria-pressed="false"
+              >
+                தமிழ்
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <nav class="site-nav" data-i18n-aria="nav.aria" aria-label="Main navigation">
+          <ul class="site-nav__list">
+            <li>
+              <a class="site-nav__link" href="index.html" data-i18n="nav.home"
+                >Calculator</a
+              >
+            </li>
+            <li>
+              <a
+                class="site-nav__link"
+                href="about.html"
+                aria-current="page"
+                data-i18n="nav.about"
+                >About</a
+              >
+            </li>
+            <li>
+              <a class="site-nav__link" href="contact.html" data-i18n="nav.contact"
+                >Contact</a
+              >
+            </li>
+            <li>
+              <a class="site-nav__link" href="privacy.html" data-i18n="nav.privacy"
+                >Privacy Policy</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-controls">
+          <div class="controls-group">
+            <button
+              type="button"
+              class="theme-toggle"
+              data-theme-toggle
+              aria-label="Switch to light theme"
+              title="Switch to light theme"
+              aria-pressed="false"
+            >
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            </button>
+
+            <div
+              class="lang-toggle"
+              role="group"
+              data-i18n-aria="lang.aria"
+              aria-label="Select language"
+            >
+              <button
+                type="button"
+                class="lang-toggle__btn"
+                data-lang-btn="en"
+                aria-pressed="true"
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                class="lang-toggle__btn"
+                data-lang-btn="ta"
+                aria-pressed="false"
+              >
+                தமிழ்
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      <div class="page-header">
+        <h1 class="page-header__title" data-i18n="about.title">About This Calculator</h1>
+        <p class="page-header__lead" data-i18n="about.lead">
+          A fast, lightweight, unofficial tool built to help TNPSC Group 4 candidates check
+          their estimated marks accurately.
+        </p>
+      </div>
+
+      <article class="prose-card">
+        <h2 data-i18n="about.h1">Purpose</h2>
+        <p data-i18n="about.p1">
+          After checking answers against a provisional or final answer key, candidates often
+          need a quick way to calculate marks across all three sections without arithmetic
+          mistakes. This tool works reliably even on slow mobile data connections with no
+          login, no tracking accounts, and no unnecessary downloads.
+        </p>
+
+        <h2 data-i18n="about.h2">Scoring Method Used</h2>
+        <ul>
+          <li data-i18n="about.li1">
+            Part A — Tamil Eligibility-cum-Scoring Test: 0 to 100 questions (max 150
+            marks).
+          </li>
+          <li data-i18n="about.li2">
+            General Studies: 0 to 75 questions (max 112.5 marks).
+          </li>
+          <li data-i18n="about.li3">
+            Aptitude &amp; Mental Ability: 0 to 25 questions (max 37.5 marks).
+          </li>
+          <li data-i18n="about.li4">
+            Each correct answer equals 1.5 marks. Wrong or blank answers carry 0 marks (no
+            negative marking).
+          </li>
+          <li data-i18n="about.li5">
+            If Part A Tamil marks are below 60 out of 150, other sections are marked as not
+            evaluated.
+          </li>
+          <li data-i18n="about.li6">
+            When Tamil meets the 60 mark minimum, the total out of 300 is checked against
+            the 90 mark minimum.
+          </li>
+        </ul>
+
+        <h2 data-i18n="about.h3">Unofficial Notice</h2>
+        <p data-i18n="about.p3">
+          This website is independent and unofficial. It is not connected with, sponsored
+          by, or endorsed by the Tamil Nadu Public Service Commission (TNPSC). Reaching the
+          minimum qualifying marks does not guarantee selection; actual cut-offs vary by
+          post, category, and year.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-note" data-i18n="footer.unofficial">
+            This is an independent, unofficial tool built for candidates to estimate their
+            TNPSC Group 4 marks. It is not connected with the Tamil Nadu Public Service
+            Commission (TNPSC).
+          </p>
+          <p class="footer-meta">
+            © <span id="current-year">2026</span> ·
+            <span data-i18n="footer.rights"
+              >All calculations run in your browser.</span
+            >
+          </p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="nav.home">Calculator</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="js/scoring.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
